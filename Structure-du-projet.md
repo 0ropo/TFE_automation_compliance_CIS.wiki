@@ -1,5 +1,5 @@
-# Voici la structure actuelle du projet
-TFE_automation_compliance_CIS/
+# Structure actuelle du projet
+`TFE_automation_compliance_CIS/
 ├── playbooks/              # Playbooks Ansible principaux
 ├── roles/                  # Rôles Ansible (structure classique)
 ├── inventory/              # Fichier hosts.yml avec les hôtes à scanner
@@ -7,4 +7,4 @@ TFE_automation_compliance_CIS/
 ├── correctif.txt           # Fichier texte listant les règles à appliquer
 ├── param_file.yml          # Valeurs de paramètres (optionnel)
 ├── rapport/                # Dossier contenant le rapport PDF
-├── tools/                  # Scripts auxiliaires Python si besoin
+├── tools/                  # Scripts auxiliaires Python si besoin`
