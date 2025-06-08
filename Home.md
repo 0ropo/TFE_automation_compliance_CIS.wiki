@@ -1,0 +1,11 @@
+Bienvenue sur le wiki officiel de TFE_automation_compliance_CIS !
+
+Ce projet est réalisé dans le cadre de mon Travail de fin d'étude pour mes 3 années en Technologies de l'Informatique à L'EPHEC. Le but est de créer un outil modulable permettant de générer des rapports de conformité par rapport aux bonnes pratiques CIS. 
+
+Voici les différentes fonctionnalités implémentées: 
+
+* Détecter la technologie de l'appareil utilisée.
+* Se connecter en SSH sur un appareil pour y récupérer les fichiers de configurations.
+* Générer un rapport de conformité par rapport aux bonne pratiques CIS.
+* Séléctionner les commandes à appliquer sur base du rapport.
+* Appliquer toutes les commandes sur base du rapport. 
