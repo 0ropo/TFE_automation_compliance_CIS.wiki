@@ -1,5 +1,7 @@
+
+***
 # Structure actuelle du projet
-`TFE_automation_compliance_CIS/
+> `TFE_automation_compliance_CIS/
 ├── playbooks/              # Playbooks Ansible principaux
 ├── roles/                  # Rôles Ansible (structure classique)
 ├── inventory/              # Fichier hosts.yml avec les hôtes à scanner
