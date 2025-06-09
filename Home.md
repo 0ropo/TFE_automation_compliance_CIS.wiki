@@ -11,6 +11,9 @@ r y récupérer les fichiers de configurations.
 * Séléctionner les commandes à appliquer sur base du rapport.
 * Appliquer toutes les commandes sur base du rapport. 
 
-## Représentation des modules
+## Représentation des modules et de l'architecture
+
+Voici un schéma pour mieux illustrer l'architecture du projet et les différents modules qui intéragissent entre-eux.
+
 
 ![schéma de l'architecture](https://github.com/user-attachments/assets/31f22b0f-9f0c-44b9-ac16-207eb932309e)
