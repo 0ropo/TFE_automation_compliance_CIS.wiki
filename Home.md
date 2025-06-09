@@ -5,7 +5,12 @@ Ce projet est réalisé dans le cadre de mon Travail de fin d'étude pour mes 3 
 Voici les différentes fonctionnalités implémentées: 
 
 * Détecter la technologie de l'appareil utilisée.
-* Se connecter en SSH sur un appareil pour y récupérer les fichiers de configurations.
+* Se connecter en SSH sur un appareil pou
+r y récupérer les fichiers de configurations.
 * Générer un rapport de conformité par rapport aux bonne pratiques CIS.
 * Séléctionner les commandes à appliquer sur base du rapport.
 * Appliquer toutes les commandes sur base du rapport. 
+
+## Représentation des modules
+
+![schéma de l'architecture](https://github.com/user-attachments/assets/31f22b0f-9f0c-44b9-ac16-207eb932309e)
